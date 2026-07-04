@@ -1,7 +1,9 @@
 # Design System
 
 A living component library and visual language reference built with React and TypeScript.
-Live at [helinokcu.com/design-system](https://helinokcu.com/design-system)
+
+> This component is part of [helinokcu.com](https://helinokcu.com/design-system).
+> Styles use Tailwind CSS with custom design tokens defined in the main portfolio repo.
 
 ## What's inside
 
